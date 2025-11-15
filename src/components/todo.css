@@ -1,0 +1,110 @@
+/* Container setup */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Main box */
+.main {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Heading */
+.main h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input and Add button */
+.display {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.display input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.display button {
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.display button:hover {
+  background-color: #0056b3;
+}
+
+/* Todo list */
+.data {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.data li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #eef2f7;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Delete button */
+.data li button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.data li button:hover {
+  background-color: #a71d2a;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .main {
+    padding: 20px;
+  }
+
+  .display input {
+    font-size: 14px;
+  }
+
+  .display button {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .data li {
+    font-size: 14px;
+  }
+}
